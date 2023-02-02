@@ -20,7 +20,7 @@
 4. Clarify sprint 1 requirements for other team members, **Hakim**
 5. Make the first Issues and research for the technologies to be used, **everyone**
 
-Decisions Made:
+### Decisions Made:
 * Front-end sub-team: Hakim & Ismael
 * Backend sub-team: Abdel & Zakaria
 * Technologies: ReactJS, Django, Heroku, Docker
