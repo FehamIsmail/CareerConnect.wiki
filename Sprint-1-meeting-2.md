@@ -17,7 +17,7 @@
 3. Draw the model architecture for the database, Backend sub-team (Abdel & Zakaria)
 4. Incorporate TA's feedback into the README, Abdel
 
-Decisions Made:
+### Decisions Made:
 * Django will be used as a REST API for communication with the frontend
 * The model architecture for the database will be finalized and implemented in the next sprint
 
