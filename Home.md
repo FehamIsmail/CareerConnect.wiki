@@ -1,1 +1,1 @@
-Welcome to the -hiza_tech-soen341project2023- wiki!
+Welcome to the HizaTech wiki!
