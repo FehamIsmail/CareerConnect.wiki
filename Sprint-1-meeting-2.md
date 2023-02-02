@@ -1,7 +1,7 @@
 ## Meeting #2
 
 ### Meeting Date: Jan. 1, 2023
-### Duration: ~45 hour
+### Duration: ~45 min
 
 ### Attendees: **Abdel, Hakim, Ismael, Zakaria**
 
