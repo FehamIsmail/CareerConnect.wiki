@@ -1,0 +1,5 @@
+- [Employer]: As an employer, I want to be notified when an applicant applies to a posting.
+- [Employer]: As an employer, I want to post postings and edit/remove them. 
+- [Student]: As a student, I want to be able to modify my profile
+- [Student]: As a student I want to be able to create an account.
+- [Employer]: As an employer, I want to be able to create an account
