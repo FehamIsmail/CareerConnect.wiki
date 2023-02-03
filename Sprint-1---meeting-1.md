@@ -23,7 +23,7 @@
 ### Decisions Made:
 * Front-end sub-team: Hakim & Ismael
 * Backend sub-team: Abdel & Zakaria
-* Technologies: ReactJS, Django, Heroku, Docker
+* Technologies: ReactJS, Figma, Django, Heroku, Docker 
 
 ***
 ### Meeting Master: Zakaria
