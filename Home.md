@@ -1,1 +1,1 @@
-Welcome to the HizaTech wiki!
+Welcome to the CareerConnect wiki!
