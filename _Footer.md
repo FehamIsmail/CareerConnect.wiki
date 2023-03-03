@@ -1,1 +1,1 @@
-HizaTech _2023_ - **Abdel, Hakim, Ismail, Zakaria**
+CareerConnect _2023_ - **Abdelkader, Abdul-Hakim, Ismail, Zakaria**
