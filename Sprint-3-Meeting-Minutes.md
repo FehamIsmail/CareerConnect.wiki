@@ -25,3 +25,40 @@
 ### Meeting Master: **Hakim**
 
 ***
+
+# Meeting #2
+
+### Meeting Date: Mar. 22, 2023
+### Duration: 120 min
+
+### Attendees: **Abdel, Hakim, Ismail, Zakaria**
+
+### Agenda:
+1. Connect backend and frontend for some features
+2. Test with Postman as a team to resolve authentication problems
+3. Determine the general workflow of remaining features
+4. Talk about integration testing and what we will use
+5. Select 3 potential new features for the project
+
+### Action Items and Assignee:
+1. Fix Abdel's connection problem with the frontend (see .json file) **(Ismail & Abdel)**
+2. Redirect to login page after registering instead of home page **(Ismail & Hakim)**
+3. Add password requirements for the user to know what a valid password is **(Ismail & Hakim)**
+4. Fix Hakim's backend problems **(Hakim & Zakaria)**
+5. Add job status information to a job posting **(Abdel)**
+6. Create middle table in DB to make a relation between job and Application through the Status of the job **(Zakaria)**
+
+
+### Decisions Made:
+* When anyone makes a change in the backend, they must go through **Zakaria** first
+* Only one person should make migrations
+* Integration testing questions must be asked to the TA before we start that
+* When an employer posts a job, status automatically changes to "Open".
+* When an employer wants to select candidates, it is done in 3 phases.
+1- Select the candidates that go to interview 
+2- Select the candidates that pass the interview 
+3- Select the candidates that will receive an offer.
+
+### Meeting Master: **Zakaria**
+
+***
