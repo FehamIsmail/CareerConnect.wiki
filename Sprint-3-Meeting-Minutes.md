@@ -29,7 +29,7 @@
 # Meeting #2
 
 ### Meeting Date: Mar. 22, 2023
-### Duration: 120 min
+### Duration: 180 min
 
 ### Attendees: **Abdel, Hakim, Ismail, Zakaria**
 
@@ -58,6 +58,10 @@
 1- Select the candidates that go to interview 
 2- Select the candidates that pass the interview 
 3- Select the candidates that will receive an offer.
+* 3 New proposed features
+1.  An employer can refer a candidate that applied to one of his jobs, to another employer or to another of his own job positions. The student would need to allow such recommendation to happen in his account settings.
+2.  Allowing the linking of a CareerConnect account with another AUTH provider like Google, Facebook or Microsoft to allow for an easier connection process.
+3.  Adding jobs to favorites/shortlist.
 
 ### Meeting Master: **Zakaria**
 
