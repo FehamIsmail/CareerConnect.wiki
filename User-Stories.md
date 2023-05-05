@@ -1,7 +1,0 @@
-- [Employer]: As an employer, I want to be notified when an applicant applies to a posting. ([#15](https://github.com/FehamIsmail/-hiza_tech-soen341project2023-/issues/15))
-- [Employer]: As an employer, I want to post postings. ([#14](https://github.com/FehamIsmail/-hiza_tech-soen341project2023-/issues/14))
-- [Employer]: As an employer, I want to modify postings. ([#18](https://github.com/FehamIsmail/-hiza_tech-soen341project2023-/issues/18))
-- [Employer]: As an employer, I want to delete postings. ([#19](https://github.com/FehamIsmail/-hiza_tech-soen341project2023-/issues/19))
-- [Student]: As a student, I want to be able to modify my profile. ([#13](https://github.com/FehamIsmail/-hiza_tech-soen341project2023-/issues/13))
-- [Student]: As a student I want to be able to create an account.([#12](https://github.com/FehamIsmail/-hiza_tech-soen341project2023-/issues/12))
-- [Employer]: As an employer, I want to be able to create an account.([#11](https://github.com/FehamIsmail/-hiza_tech-soen341project2023-/issues/11))
